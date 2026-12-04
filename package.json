@@ -17,15 +17,15 @@
   },
   "devDependencies": {
     "@getpaseo/server": "0.4.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "classic-level": "^3.0.0",
-    "lucide-static": "1.78.0",
+    "lucide-static": "1.84.0",
     "pino": "^10.4.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tweetnacl": "^1.0.3",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1",
-    "ws": "^8.23.0"
+    "vitest": "^5.1.2",
+    "ws": "^8.23.1"
   },
   "repository": {
     "type": "git",
